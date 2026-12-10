@@ -99,4 +99,4 @@ Stack: Java 11, Swing with FlatLaf 3.4, SQLite JDBC 3.45, SLF4J 2.0. Built with 
 - The app trusts the database file. Anyone with write access to `nextque.db` can change tickets.
 - The 5 second polling is enough for a few counters, not for a busy office with many windows.
 - There are no automated tests.
-- There is no license file, so all rights are reserved by default. Add one if you want others to reuse the code.
+- MIT licensed. The default passwords and the plain-text storage are still a real risk; fix those before any real use.
